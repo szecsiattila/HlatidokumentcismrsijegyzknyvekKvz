@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hálózati dokumentáció és mérési jegyzőkönyvek Kvíz</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.45);
+}
+
+h1{
+    text-align:center;
+    color:#38bdf8;
+}
+
+.question{
+    background:#334155;
+    padding:18px;
+    margin-bottom:24px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.question h3{
+    margin-top:0;
+}
+
+button{
+    background:#38bdf8;
+    border:none;
+    padding:14px 24px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+
+.result{
+    margin-top:25px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.correct{
+    color:#22c55e;
+}
+
+.wrong{
+    color:#ef4444;
+}
+
+.feedback{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+code{
+    background:#0f172a;
+    color:#facc15;
+    padding:2px 6px;
+    border-radius:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Hálózati dokumentáció és mérési jegyzőkönyvek Kvíz</h1>
+
+<form id="quizForm">
+
+<div class="question">
+<h3>1. Mi a hálózati dokumentáció egyik legfontosabb célja?</h3>
+
+<label><input type="radio" name="q1" value="a">
+Az üzemeltetés és hibakeresés támogatása</label><br>
+
+<label><input type="radio" name="q1" value="b">
+A switch CPU-terhelés csökkentése</label><br>
+
+<label><input type="radio" name="q1" value="c">
+Az automatikus IP-cím kiosztás helyettesítése</label>
+</div>
+
+<div class="question">
+<h3>2. Mit tartalmazhat egy mérési jegyzőkönyv?</h3>
+
+<label><input type="radio" name="q2" value="a">
+Mérési eredményeket, időpontot és eszközadatokat</label><br>
+
+<label><input type="radio" name="q2" value="b">
+Csak a hálózati topológiát</label><br>
+
+<label><input type="radio" name="q2" value="c">
+Kizárólag VLAN konfigurációkat</label>
+</div>
+
+<div class="question">
+<h3>3. Mire használható a hibajegy rendszer?</h3>
+
+<label><input type="radio" name="q3" value="a">
+Hibák nyilvántartására és követésére</label><br>
+
+<label><input type="radio" name="q3" value="b">
+Firmware frissítések automatikus telepítésére</label><br>
+
+<label><input type="radio" name="q3" value="c">
+WiFi csatornák optimalizálására</label>
+</div>
+
+<div class="question">
+<h3>4. Mit jelent a rack unit (U)?</h3>
+
+<label><input type="radio" name="q4" value="a">
+Rack eszközök szabványos magassági mértékegysége</label><br>
+
+<label><input type="radio" name="q4" value="b">
+A rack maximális energiafogyasztása</label><br>
+
+<label><input type="radio" name="q4" value="c">
+A switch uplink portjainak száma</label>
+</div>
+
+<div class="question">
+<h3>5. Miért fontos a rack címkézés?</h3>
+
+<label><input type="radio" name="q5" value="a">
+Gyorsabb azonosítást és hibakeresést tesz lehetővé</label><br>
+
+<label><input type="radio" name="q5" value="b">
+Csökkenti az Ethernet kábelek késleltetését</label><br>
+
+<label><input type="radio" name="q5" value="c">
+Megakadályozza a broadcast storm kialakulását</label>
+</div>
+
+<div class="question">
+<h3>6. Mit tartalmaz egy porttábla?</h3>
+
+<label><input type="radio" name="q6" value="a">
+Portokhoz tartozó eszközöket és kapcsolatokat</label><br>
+
+<label><input type="radio" name="q6" value="b">
+A DHCP lease időket</label><br>
+
+<label><input type="radio" name="q6" value="c">
+Az összes routing protokoll beállítását</label>
+</div>
+
+<div class="question">
+<h3>7. Mire szolgál a patch panel?</h3>
+
+<label><input type="radio" name="q7" value="a">
+A strukturált kábelezés rendezett csatlakoztatására</label><br>
+
+<label><input type="radio" name="q7" value="b">
+WiFi jelerősség növelésére</label><br>
+
+<label><input type="radio" name="q7" value="c">
+STP root bridge kiválasztására</label>
+</div>
+
+<div class="question">
+<h3>8. Miért kell dokumentálni a VLAN-okat?</h3>
+
+<label><input type="radio" name="q8" value="a">
+Azonosítható legyen a hálózati szegmentáció</label><br>
+
+<label><input type="radio" name="q8" value="b">
+Automatikusan gyorsabb legyen a routing</label><br>
+
+<label><input type="radio" name="q8" value="c">
+A trunk portok ne kerüljenek blocking állapotba</label>
+</div>
+
+<div class="question">
+<h3>9. Melyik program alkalmas topológiai rajz készítésére?</h3>
+
+<label><input type="radio" name="q9" value="a">
+Microsoft Visio</label><br>
+
+<label><input type="radio" name="q9" value="b">
+Wireshark</label><br>
+
+<label><input type="radio" name="q9" value="c">
+PuTTY</label>
+</div>
+
+<div class="question">
+<h3>10. Miért fontos a naprakész dokumentáció?</h3>
+
+<label><input type="radio" name="q10" value="a">
+Gyorsabb hibakeresést és üzemeltetést tesz lehetővé</label><br>
+
+<label><input type="radio" name="q10" value="b">
+Növeli a switch portok sávszélességét</label><br>
+
+<label><input type="radio" name="q10" value="c">
+Csökkenti a DHCP broadcast forgalmat</label>
+</div>
+
+<div class="question">
+<h3>11. Mit tartalmazhat egy topológiai rajz?</h3>
+
+<label><input type="radio" name="q11" value="a">
+Eszközkapcsolatokat és hálózati struktúrát</label><br>
+
+<label><input type="radio" name="q11" value="b">
+Csak IP-cím nélküli ikonokat</label><br>
+
+<label><input type="radio" name="q11" value="c">
+Kizárólag vezeték nélküli kapcsolatokat</label>
+</div>
+
+<div class="question">
+<h3>12. Mi lehet egy hibajegy fontos eleme?</h3>
+
+<label><input type="radio" name="q12" value="a">
+Hibajelenség és javítási lépések</label><br>
+
+<label><input type="radio" name="q12" value="b">
+Switch firmware bináris tartalma</label><br>
+
+<label><input type="radio" name="q12" value="c">
+WiFi jelszólista</label>
+</div>
+
+<div class="question">
+<h3>13. Miért hasznos a portok címkézése?</h3>
+
+<label><input type="radio" name="q13" value="a">
+Egyszerűbb azonosítást biztosít karbantartáskor</label><br>
+
+<label><input type="radio" name="q13" value="b">
+Automatikusan növeli a PoE teljesítményt</label><br>
+
+<label><input type="radio" name="q13" value="c">
+Megszünteti a Layer2 loopokat</label>
+</div>
+
+<div class="question">
+<h3>14. Melyik adat szerepelhet mérési jegyzőkönyvben?</h3>
+
+<label><input type="radio" name="q14" value="a">
+Kábelteszt eredménye</label><br>
+
+<label><input type="radio" name="q14" value="b">
+STP root bridge jelszó</label><br>
+
+<label><input type="radio" name="q14" value="c">
+VLAN native mismatch hash érték</label>
+</div>
+
+<div class="question">
+<h3>15. Miért fontos a strukturált rack kialakítás?</h3>
+
+<label><input type="radio" name="q15" value="a">
+Könnyebb üzemeltetést és jobb áttekinthetőséget biztosít</label><br>
+
+<label><input type="radio" name="q15" value="b">
+Növeli az internetkapcsolat sebességét</label><br>
+
+<label><input type="radio" name="q15" value="c">
+Automatikusan optimalizálja az OSPF útvonalakat</label>
+</div>
+
+<div class="question">
+<h3>16. Miért hasznos a dokumentált IP-cím terv?</h3>
+
+<label><input type="radio" name="q16" value="a">
+Segíti a hálózati eszközök azonosítását</label><br>
+
+<label><input type="radio" name="q16" value="b">
+Megakadályozza a CRC hibákat</label><br>
+
+<label><input type="radio" name="q16" value="c">
+Automatikusan létrehozza a VLAN-okat</label>
+</div>
+
+<div class="question">
+<h3>17. Melyik lehet a dokumentáció része?</h3>
+
+<label><input type="radio" name="q17" value="a">
+Rack elrendezési diagram</label><br>
+
+<label><input type="radio" name="q17" value="b">
+ARP cache időzítő</label><br>
+
+<label><input type="radio" name="q17" value="c">
+CPU mikroarchitektúra leírás</label>
+</div>
+
+<div class="question">
+<h3>18. Miért veszélyes az elavult dokumentáció?</h3>
+
+<label><input type="radio" name="q18" value="a">
+Hibás üzemeltetési döntésekhez vezethet</label><br>
+
+<label><input type="radio" name="q18" value="b">
+Csökkenti a switch uplink sebességét</label><br>
+
+<label><input type="radio" name="q18" value="c">
+Kikapcsolhatja az STP-t</label>
+</div>
+
+<button type="button" onclick="checkQuiz()">Kvíz kiértékelése</button>
+
+<div class="result" id="result"></div>
+
+</form>
+
+</div>
+
+<script>
+
+function checkQuiz(){
+
+const answers = {
+
+q1:{correct:"a",text:"Az üzemeltetés és hibakeresés támogatása"},
+q2:{correct:"a",text:"Mérési eredményeket, időpontot és eszközadatokat"},
+q3:{correct:"a",text:"Hibák nyilvántartására és követésére"},
+q4:{correct:"a",text:"Rack eszközök szabványos magassági mértékegysége"},
+q5:{correct:"a",text:"Gyorsabb azonosítást és hibakeresést tesz lehetővé"},
+q6:{correct:"a",text:"Portokhoz tartozó eszközöket és kapcsolatokat"},
+q7:{correct:"a",text:"A strukturált kábelezés rendezett csatlakoztatására"},
+q8:{correct:"a",text:"Azonosítható legyen a hálózati szegmentáció"},
+q9:{correct:"a",text:"Microsoft Visio"},
+q10:{correct:"a",text:"Gyorsabb hibakeresést és üzemeltetést tesz lehetővé"},
+q11:{correct:"a",text:"Eszközkapcsolatokat és hálózati struktúrát"},
+q12:{correct:"a",text:"Hibajelenség és javítási lépések"},
+q13:{correct:"a",text:"Egyszerűbb azonosítást biztosít karbantartáskor"},
+q14:{correct:"a",text:"Kábelteszt eredménye"},
+q15:{correct:"a",text:"Könnyebb üzemeltetést és jobb áttekinthetőséget biztosít"},
+q16:{correct:"a",text:"Segíti a hálózati eszközök azonosítását"},
+q17:{correct:"a",text:"Rack elrendezési diagram"},
+q18:{correct:"a",text:"Hibás üzemeltetési döntésekhez vezethet"}
+
+};
+
+let score = 0;
+
+document.querySelectorAll(".feedback").forEach(el => el.remove());
+
+document.querySelectorAll(".question").forEach(q => {
+q.style.border = "none";
+});
+
+for(let q in answers){
+
+let selected = document.querySelector(`input[name="${q}"]:checked`);
+let firstInput = document.querySelector(`input[name="${q}"]`);
+
+if(!firstInput) continue;
+
+let questionDiv = firstInput.closest(".question");
+
+if(selected && selected.value === answers[q].correct){
+
+score++;
+
+questionDiv.style.border = "3px solid #22c55e";
+
+let feedback = document.createElement("div");
+feedback.className = "feedback";
+feedback.style.color = "#22c55e";
+feedback.innerHTML = "✔ Helyes válasz!";
+questionDiv.appendChild(feedback);
+
+}else{
+
+questionDiv.style.border = "3px solid #ef4444";
+
+let feedback = document.createElement("div");
+feedback.className = "feedback";
+feedback.style.color = "#ef4444";
+feedback.innerHTML = `✖ Helyes válasz: <b>${answers[q].text}</b>`;
+questionDiv.appendChild(feedback);
+
+}
+
+}
+
+const result = document.getElementById("result");
+
+result.innerHTML = `Eredmény: ${score} / 18`;
+
+if(score >= 15){
+
+result.className = "result correct";
+result.innerHTML += "<br>Kiváló! A rack dokumentációd már majdnem rendezettebb, mint a valóságban létező szervertermek többsége.";
+
+}else if(score >= 9){
+
+result.className = "result";
+result.innerHTML += "<br>Nem rossz. A patch panelek még nem alakultak át kábelspagettivé.";
+
+}else{
+
+result.className = "result wrong";
+result.innerHTML += "<br>A dokumentáció eltűnt, a portcímkék leesetek, és minden kábel ugyanabba a fekete lyukba vezet.";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
